@@ -40,8 +40,9 @@ Our end-to-end analytical pipeline combines:
 * **`notebooks/EDA_and_datacleaning.ipynb`** — **Sneha Kumar** (Project Lead)
 * **`notebooks/EDA_and_datacleaning_v1.1.ipynb`** — **Sneha Kumar** & **Jwann Sy**
 * **`notebooks/EDA Fire Data.ipynb`** — **Robin A.**
-* **`notebooks/Stat_analysis_Twosample.ipynb`** — **Sneha Kumar**
-* **`notebooks/Modeling_Logistic_and_ML.ipynb`** — **Sneha Kumar**
+* **`notebooks/Stat_analysis_Twosample_Bonferroni_v2.ipynb`** — **Sneha Kumar**
+* **`notebooks/Modeling_Logistic_and_ML_v3.ipynb`** — **Sneha Kumar**
+* **`Native_Global_Random_Forest_v1.ipynb`** - **Sneha Kumar**
 
 ---
 ## Repository Structure & Notebook Directory
